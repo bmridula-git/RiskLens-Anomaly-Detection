@@ -35,12 +35,6 @@ The application processes uploaded CSV activity data and presents anomaly counts
 - Matplotlib
 - OpenPyXL
 
-## Dashboard
-
-The Streamlit dashboard provides an interactive interface for uploading activity data, running anomaly detection, viewing risk indicators, and exporting the analysis report.
-
-![RiskLens Dashboard](screenshots/dashboard.png)
-
 ## Project Structure
 
 ```text
